@@ -2,8 +2,8 @@ import Std.Data.HashMap
 
 def processCharNats (list : List (Char × Nat)) : List Char :=
   list.map (λ (c, _) => c)
-  |>.filter (· != '?')
-  |>.eraseDups
+    |>.filter (· != '?')
+    |>.eraseDups
 
 def doesInstSizeWork (zipped : List (Char × Nat)) (size : Nat) : Bool :=
   zipped.groupByKey (λ (_, i) => i % size)
